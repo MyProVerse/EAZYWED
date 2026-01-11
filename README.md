@@ -429,16 +429,6 @@ If you encounter any issues or have questions:
 - Contact: alizaman6780@gmail.com
 - Check the [Wiki](https://github.com/MyProVerse/EAZYWED-MERN-App/wiki) for detailed documentation
 
-## 🗺 Roadmap
-
-- [ ] Mobile app development (React Native)
-- [ ] Payment gateway integration
-- [ ] Real-time chat system
-- [ ] Advanced analytics dashboard
-- [ ] Multi-language support
-- [ ] AI-powered vendor matching
-- [ ] Video consultation features
-- [ ] Social media integration
 
 ---
 
